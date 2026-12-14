@@ -1,0 +1,36 @@
+# Netra Tracking
+
+> Free status lookups for Indian travel: PNR status, live train running status, and live aircraft position by flight number. Bus tracking is not live yet.
+
+Netra Tracking shows only what the railway and flight sources report. It does not publish arrival times for stations a train has not reached, does not estimate flight delays, and does not show bus data until a state feed is connected.
+
+## What this is
+- A free status lookup site for Indian travel, run by Prayagi Store & Services.
+- No account, no login, no email, no phone number, no cookies, no analytics, no ads.
+- It answers with what the source reports and says "Unavailable" when the source has nothing, rather than estimating.
+- Train and PNR lookups are answered from RailYatri public pages; flight position from the community ADS-B network.
+- The between-stations planner reads a free timetable of 5,208 trains and 8,539 stations, published as static files with the site (MIT licence, github.com/prasenjit-27/Indian-Railway-Data).
+- Direct trains only: connections are not computed yet.
+
+## Pages
+- [Home](https://prayagi-store-and-services.github.io/netra-tracking/): what the site does, in one page.
+- [PNR status](https://prayagi-store-and-services.github.io/netra-tracking/pnr-status/): Check PNR status free: booking status, current status, chart preparation, coach and berth for any 10 digit Indian Railways PNR. No login, no ads.
+- [Train status](https://prayagi-store-and-services.github.io/netra-tracking/train-status/): Check train status by train number: the station the train has left, an approximate delay and the next station. Free, no login, no invented arrival times.
+- [Live running status](https://prayagi-store-and-services.github.io/netra-tracking/train-running-status/): Live train running status by train number. See the last station a train crossed, its approximate delay and the next station, with no invented arrival times.
+- [Flight status](https://prayagi-store-and-services.github.io/netra-tracking/flight-status/): Check live flight position by flight number, free. See the aircraft, altitude, speed and heading, with the limits of free position data stated up front.
+- [Bus](https://prayagi-store-and-services.github.io/netra-tracking/bus-status/): Bus tracking on Netra Tracking is planned, not live. It will open one state at a time, and no bus times will be shown until a state feed is connected.
+- [Between stations](https://prayagi-store-and-services.github.io/netra-tracking/train-between-stations/): Find direct trains between any two Indian stations from a free timetable: departure and arrival time, journey length and the days each train runs. No fares, no seat counts.
+- [Privacy](https://prayagi-store-and-services.github.io/netra-tracking/privacy/): Netra Tracking collects no account, no email, no phone number, sets no cookies and runs no analytics. What you search is not stored. Plain language privacy note.
+
+## Data sources
+- Train and PNR data: RailYatri public pages (railyatri.in).
+- Flight position: community ADS-B network (api.adsb.lol, opendata.adsb.fi).
+- Bus: not connected yet, nothing shown.
+
+## Limits worth knowing
+- Train position is station-by-station, so it can be up to about 30 minutes old.
+- Flight data is position only: no gate, terminal, delay or schedule.
+- The timetable is a free public dataset and is not complete: Prayagraj Jn appears under its old name and code (ALLAHABAD JN / ALD), and some stations, including Prayagraj Chheoki and Rambagh, are absent. An empty result means the timetable has no direct train, not that no train runs.
+- This is not an official Indian Railways, IRCTC or airline service.
+
+Sitemap: https://prayagi-store-and-services.github.io/netra-tracking/sitemap.xml

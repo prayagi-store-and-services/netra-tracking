@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-api="https://netra-tracking-api.deepak-kushwaha5276.workers.dev">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Status by Flight Number: live aircraft position | Netra Tracking</title>
+<meta name="description" content="Check live flight position by flight number, free. See the aircraft, altitude, speed and heading, with the limits of free position data stated up front.">
+<link rel="canonical" href="https://prayagi-store-and-services.github.io/netra-tracking/flight-status/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Netra Tracking">
+<meta property="og:title" content="Flight Status by Flight Number: live aircraft position | Netra Tracking">
+<meta property="og:description" content="Check live flight position by flight number, free. See the aircraft, altitude, speed and heading, with the limits of free position data stated up front.">
+<meta property="og:url" content="https://prayagi-store-and-services.github.io/netra-tracking/flight-status/">
+<meta property="og:image" content="https://prayagi-store-and-services.github.io/netra-tracking/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flight Status by Flight Number: live aircraft position | Netra Tracking">
+<meta name="twitter:description" content="Check live flight position by flight number, free. See the aircraft, altitude, speed and heading, with the limits of free position data stated up front.">
+<meta name="twitter:image" content="https://prayagi-store-and-services.github.io/netra-tracking/assets/og.png">
+<link rel="stylesheet" href="/netra-tracking/assets/style.css">
+<link rel="icon" href="/netra-tracking/assets/favicon.svg" type="image/svg+xml">
+<script src="/netra-tracking/assets/config.js"></script>
+<script src="/netra-tracking/assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org","name":"Prayagi Store & Services","url":"https://prayagi-store-and-services.github.io/netra-eco/"},{"@type":"WebSite","@id":"https://prayagi-store-and-services.github.io/netra-tracking/#website","url":"https://prayagi-store-and-services.github.io/netra-tracking/","name":"Netra Tracking","description":"Check live flight position by flight number, free. See the aircraft, altitude, speed and heading, with the limits of free position data stated up front.","publisher":{"@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prayagi-store-and-services.github.io/netra-tracking/"},{"@type":"ListItem","position":2,"name":"Flight status","item":"https://prayagi-store-and-services.github.io/netra-tracking/flight-status/"}]},{"@type":"WebApplication","name":"Flight position by number","url":"https://prayagi-store-and-services.github.io/netra-tracking/flight-status/","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I see the gate and terminal here?","acceptedAnswer":{"@type":"Answer","text":"No. Those come from the airline's own systems and are not in free position data. Use the airport's own live page (the link above the questions) or the airport display for the gate."}},{"@type":"Question","name":"Does this show arrival delays?","acceptedAnswer":{"@type":"Answer","text":"No. It shows position. A late aircraft is visible as a position that has not moved on schedule, but we do not calculate or state a delay from it."}},{"@type":"Question","name":"Is the position real time?","acceptedAnswer":{"@type":"Answer","text":"It is the last position a receiver actually heard, usually seconds old over land. The page shows the position without printing how old it is."}},{"@type":"Question","name":"Is this data official?","acceptedAnswer":{"@type":"Answer","text":"No. It is a community ADS-B feed. It is good for \"where is it now\", not for official arrival records."}}]}]}</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/netra-tracking/">
+      <span class="eye" aria-hidden="true">👁</span>
+      <span>Netra Tracking<small>by Prayagi Team</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/netra-tracking/pnr-status/"><span class="nav-long">PNR status</span><span class="nav-short">PNR</span></a>
+      <a href="/netra-tracking/train-status/"><span class="nav-long">Train status</span><span class="nav-short">Train</span></a>
+      <a href="/netra-tracking/train-running-status/"><span class="nav-long">Running status</span><span class="nav-short">Running</span></a>
+      <a href="/netra-tracking/flight-status/" aria-current="page"><span class="nav-long">Flight status</span><span class="nav-short">Flight</span></a>
+      <a href="/netra-tracking/bus-status/"><span class="nav-long">Bus</span><span class="nav-short">Bus</span></a>
+      <a href="/netra-tracking/train-between-stations/"><span class="nav-long">Between stations</span><span class="nav-short">Between</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/netra-tracking/">Home</a> <span>/</span> Flight status</nav>
+<section class="hero">
+  <h1>Flight status by flight number</h1>
+  <p class="lede">Enter a flight number such as 6E 6380 or AI 803. You get the live position of the aircraft: altitude, speed, heading and where it is.</p>
+</section>
+
+<div class="tool">
+  <form id="flight-form" autocomplete="off" novalidate>
+    <div class="field">
+      <label for="flight-input">Flight number</label>
+      <input id="flight-input" name="number" type="text" maxlength="8" placeholder="For example 6E 6380" aria-describedby="flight-help" style="text-transform:uppercase">
+    </div>
+    <button type="submit">Check flight</button>
+  </form>
+  <p id="flight-help" class="small muted" style="margin:8px 0 0">Airline code and number, as printed on the ticket. Spaces are fine.</p>
+</div>
+<div id="flight-result" class="result" aria-live="polite"></div>
+<p class="small muted">For terminal and gate, use the airport's own live page, for example <a href="https://www.newdelhiairport.in/live-flight-information/" rel="noopener" target="_blank">Delhi Airport live flights</a>, or the board at the airport. That is a link out: we do not carry terminal or gate data.</p>
+
+<h2>Position only, and we say so</h2>
+<p>This page shows where the aircraft is. It does not show the gate, the terminal, the scheduled time or the delay, because free position data does not carry any of that. Paid flight status APIs exist, but at the volume a free public page needs they are not usable, so we do not pretend to have them.</p>
+
+<h2>What the numbers mean</h2>
+<p>Altitude is the aircraft's reported height in feet. Ground speed is converted to kilometres per hour from the reported knots. Heading is the direction the aircraft is pointing, in degrees from north. The position is a latitude and longitude, with a link to open it on a map.</p>
+
+<h2>When a flight shows nothing</h2>
+<p>The page gives one of three answers, and only what the feed supports:</p>
+<ul>
+  <li><strong>In the air</strong>: the feed is reporting the aircraft now, with altitude, speed, heading and position.</li>
+  <li><strong>On the ground</strong>: the feed reports the aircraft on the ground and still transmitting.</li>
+  <li><strong>Unavailable</strong>: no position for this number right now. Free position data does not cover that case.</li>
+</ul>
+<p>Community receivers only hear aircraft within range, mostly over land and near populated areas, so a flight can show Unavailable while it is really flying. We do not infer a landing, a takeoff or a delay from a missing signal, and we never show a last known point as if it were current.</p>
+
+<h2>Which airlines work</h2>
+<p>Flights are looked up by their radio callsign. The site maps the airline codes it knows for certain: 6E (IndiGo), AI (Air India), IX (Air India Express), SG (SpiceJet), QP (Akasa Air), I5 (AirAsia India), UK (Vistara) and 9I (Alliance Air). You can also type the callsign itself, such as IGO6380. For any other airline the page says the callsign is not mapped yet, instead of guessing.</p>
+
+<h2>Flight questions</h2>
+<details><summary>Can I see the gate and terminal here?</summary><p>No. Those come from the airline's own systems and are not in free position data. Use the airport's own live page (the link above the questions) or the airport display for the gate.</p></details>
+<details><summary>Does this show arrival delays?</summary><p>No. It shows position. A late aircraft is visible as a position that has not moved on schedule, but we do not calculate or state a delay from it.</p></details>
+<details><summary>Is the position real time?</summary><p>It is the last position a receiver actually heard, usually seconds old over land. The page shows the position without printing how old it is.</p></details>
+<details><summary>Is this data official?</summary><p>No. It is a community ADS-B feed. It is good for "where is it now", not for official arrival records.</p></details>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="links">
+      <a href="/netra-tracking/pnr-status/">PNR status</a>
+      <a href="/netra-tracking/train-status/">Train status</a>
+      <a href="/netra-tracking/train-running-status/">Running status</a>
+      <a href="/netra-tracking/flight-status/">Flight status</a>
+      <a href="/netra-tracking/bus-status/">Bus</a>
+      <a href="/netra-tracking/train-between-stations/">Between stations</a>
+      <a href="/netra-tracking/privacy/">Privacy</a>
+      <a href="https://prayagi-store-and-services.github.io/netra-eco/" rel="noopener">Netra Ecosystem</a>
+    </div>
+    <p>Train and PNR data comes from RailYatri public pages. Flight position comes from the community ADS-B network (adsb.lol, adsb.fi). Both are free sources and can be late or briefly unavailable.</p>
+    <p>Netra Tracking is not an official Indian Railways, IRCTC or airline service. For tickets, refunds and official records, use the operator's own site.</p>
+    <p class="small">Part of the <a href="https://prayagi-store-and-services.github.io/netra-eco/" rel="noopener">Netra Ecosystem</a>. Built by Prayagi Store &amp; Services.</p>
+  </div>
+</footer>
+</body>
+</html>

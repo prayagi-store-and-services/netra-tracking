@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-api="https://netra-tracking-api.deepak-kushwaha5276.workers.dev">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Train Running Status: where is my train right now | Netra Tracking</title>
+<meta name="description" content="Live train running status by train number. See the last station a train crossed, its approximate delay and the next station, with no invented arrival times.">
+<link rel="canonical" href="https://prayagi-store-and-services.github.io/netra-tracking/train-running-status/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Netra Tracking">
+<meta property="og:title" content="Live Train Running Status: where is my train right now | Netra Tracking">
+<meta property="og:description" content="Live train running status by train number. See the last station a train crossed, its approximate delay and the next station, with no invented arrival times.">
+<meta property="og:url" content="https://prayagi-store-and-services.github.io/netra-tracking/train-running-status/">
+<meta property="og:image" content="https://prayagi-store-and-services.github.io/netra-tracking/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live Train Running Status: where is my train right now | Netra Tracking">
+<meta name="twitter:description" content="Live train running status by train number. See the last station a train crossed, its approximate delay and the next station, with no invented arrival times.">
+<meta name="twitter:image" content="https://prayagi-store-and-services.github.io/netra-tracking/assets/og.png">
+<link rel="stylesheet" href="/netra-tracking/assets/style.css">
+<link rel="icon" href="/netra-tracking/assets/favicon.svg" type="image/svg+xml">
+<script src="/netra-tracking/assets/config.js"></script>
+<script src="/netra-tracking/assets/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org","name":"Prayagi Store & Services","url":"https://prayagi-store-and-services.github.io/netra-eco/"},{"@type":"WebSite","@id":"https://prayagi-store-and-services.github.io/netra-tracking/#website","url":"https://prayagi-store-and-services.github.io/netra-tracking/","name":"Netra Tracking","description":"Live train running status by train number. See the last station a train crossed, its approximate delay and the next station, with no invented arrival times.","publisher":{"@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org"},"inLanguage":"en-IN"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://prayagi-store-and-services.github.io/netra-tracking/"},{"@type":"ListItem","position":2,"name":"Live running status","item":"https://prayagi-store-and-services.github.io/netra-tracking/train-running-status/"}]},{"@type":"WebApplication","name":"Live train running status","url":"https://prayagi-store-and-services.github.io/netra-tracking/train-running-status/","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://prayagi-store-and-services.github.io/netra-tracking/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this the same as \"where is my train\"?","acceptedAnswer":{"@type":"Answer","text":"It answers the same question with the same kind of data. We do not copy another app's data, and we do not claim GPS on the train: the position comes from station reports."}},{"@type":"Question","name":"Why is the next station shown without a time?","acceptedAnswer":{"@type":"Answer","text":"Because a time for a station the train has not reached is a prediction. We show the name, then the details once the train crosses it."}},{"@type":"Question","name":"Can I follow a train for the whole journey?","acceptedAnswer":{"@type":"Answer","text":"Yes, by checking the same train number again. Each check reads the latest report. The Telegram bot @NetraTravelTrackerBot does the same job and messages you as the train moves."}},{"@type":"Question","name":"What if the train is cancelled or rescheduled?","acceptedAnswer":{"@type":"Answer","text":"The page shows what the source reports. If the source has no position for today's run, it says so. For a cancellation, the official source is NTES or IRCTC."}}]}]}</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/netra-tracking/">
+      <span class="eye" aria-hidden="true">👁</span>
+      <span>Netra Tracking<small>by Prayagi Team</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/netra-tracking/pnr-status/"><span class="nav-long">PNR status</span><span class="nav-short">PNR</span></a>
+      <a href="/netra-tracking/train-status/"><span class="nav-long">Train status</span><span class="nav-short">Train</span></a>
+      <a href="/netra-tracking/train-running-status/" aria-current="page"><span class="nav-long">Running status</span><span class="nav-short">Running</span></a>
+      <a href="/netra-tracking/flight-status/"><span class="nav-long">Flight status</span><span class="nav-short">Flight</span></a>
+      <a href="/netra-tracking/bus-status/"><span class="nav-long">Bus</span><span class="nav-short">Bus</span></a>
+      <a href="/netra-tracking/train-between-stations/"><span class="nav-long">Between stations</span><span class="nav-short">Between</span></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/netra-tracking/">Home</a> <span>/</span> Live running status</nav>
+<section class="hero">
+  <h1>Live train running status</h1>
+  <p class="lede">Running status answers one question: where is this train now? Enter the train number to see the last station it crossed and how late it is running. Have a PNR? Switch to PNR at the top.</p>
+</section>
+
+<div class="tool" data-track-tool data-default="train">
+  <p class="chooser-label" id="track-choose-label">Track by</p>
+  <div class="chooser" role="radiogroup" aria-labelledby="track-choose-label">
+    <button type="button" class="chooser-opt" data-mode="pnr" role="radio" aria-checked="false">
+      <span class="chooser-title">PNR number</span>
+      <span class="chooser-sub">From the ticket, 10 digits</span>
+    </button>
+    <button type="button" class="chooser-opt" data-mode="train" role="radio" aria-checked="true">
+      <span class="chooser-title">Train number</span>
+      <span class="chooser-sub">4 or 5 digits, no PNR needed</span>
+    </button>
+  </div>
+  <form id="track-form" autocomplete="off" novalidate>
+    <div class="field">
+      <label for="track-input" id="track-label">PNR number</label>
+      <input id="track-input" name="q" type="text" inputmode="numeric" data-digits="1" maxlength="10" placeholder="10 digit PNR" aria-describedby="track-help track-error">
+    </div>
+    <button type="submit" id="track-submit">Check PNR</button>
+  </form>
+  <p id="track-error" class="field-error" role="alert" hidden></p>
+  <p id="track-help" class="small muted" style="margin:8px 0 0">Running status works from the train number. If you have the ticket PNR, the PNR lookup also shows the train.</p>
+</div>
+<div id="track-result" class="result" aria-live="polite"></div>
+
+<h2>How live running status is built</h2>
+<p>A train reports its position station by station. Each report says one of three things about a station: the train arrived, it departed, or it crossed without stopping. The most recent of those reports is the train's live position, and that is exactly what this page shows.</p>
+
+<h2>What the card means</h2>
+<p>The top pill is the delay, rounded and marked approximate. Below it is the last station the train left and the time it was reported there. The next station is shown by name, with no time, because there is no honest time to give yet.</p>
+
+<h2>How accurate it is</h2>
+<p>It is as accurate as the last report and no more. Trains cross long stretches between stations, so the position can sit at one station for twenty or thirty minutes. If the source has no report at all for today's run, the page says that instead of showing yesterday's position.</p>
+
+<h2>Running status questions</h2>
+<details><summary>Is this the same as "where is my train"?</summary><p>It answers the same question with the same kind of data. We do not copy another app's data, and we do not claim GPS on the train: the position comes from station reports.</p></details>
+<details><summary>Why is the next station shown without a time?</summary><p>Because a time for a station the train has not reached is a prediction. We show the name, then the details once the train crosses it.</p></details>
+<details><summary>Can I follow a train for the whole journey?</summary><p>Yes, by checking the same train number again. Each check reads the latest report. The Telegram bot @NetraTravelTrackerBot does the same job and messages you as the train moves.</p></details>
+<details><summary>What if the train is cancelled or rescheduled?</summary><p>The page shows what the source reports. If the source has no position for today's run, it says so. For a cancellation, the official source is NTES or IRCTC.</p></details>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="links">
+      <a href="/netra-tracking/pnr-status/">PNR status</a>
+      <a href="/netra-tracking/train-status/">Train status</a>
+      <a href="/netra-tracking/train-running-status/">Running status</a>
+      <a href="/netra-tracking/flight-status/">Flight status</a>
+      <a href="/netra-tracking/bus-status/">Bus</a>
+      <a href="/netra-tracking/train-between-stations/">Between stations</a>
+      <a href="/netra-tracking/privacy/">Privacy</a>
+      <a href="https://prayagi-store-and-services.github.io/netra-eco/" rel="noopener">Netra Ecosystem</a>
+    </div>
+    <p>Train and PNR data comes from RailYatri public pages. Flight position comes from the community ADS-B network (adsb.lol, adsb.fi). Both are free sources and can be late or briefly unavailable.</p>
+    <p>Netra Tracking is not an official Indian Railways, IRCTC or airline service. For tickets, refunds and official records, use the operator's own site.</p>
+    <p class="small">Part of the <a href="https://prayagi-store-and-services.github.io/netra-eco/" rel="noopener">Netra Ecosystem</a>. Built by Prayagi Store &amp; Services.</p>
+  </div>
+</footer>
+</body>
+</html>

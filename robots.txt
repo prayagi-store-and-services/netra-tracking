@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prayagi-store-and-services.github.io/netra-tracking/sitemap.xml
